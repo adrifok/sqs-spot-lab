@@ -1,0 +1,8 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+build/
+.env
+doc.txt
+poison-*.txt
+__pycache__/
